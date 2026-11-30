@@ -1,0 +1,14 @@
+{
+  "id": "fanatec-clubsport-formula-v2-5-x",
+  "name": "ClubSport Formula V2.5 X",
+  "maker": "Fanatec",
+  "diameterMm": 270,
+  "screen": {},
+  "author": "Virtual Real Cockpit",
+  "authorUrl": "https://virtualrealcockpit.com",
+  "source": "Modelled from the real wheel",
+  "license": "CC-BY-4.0",
+  "version": 1,
+  "appMin": "0.3.7",
+  "notes": "Real size, turns about the real steering shaft, facing +Z, with the screen fit in the file. No maker logos, the rev and flag LEDs are off (dark lenses), red accents, and the carbon is a soft colour texture so it reads well in the headset."
+}

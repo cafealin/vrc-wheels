@@ -22,7 +22,31 @@
       "widthMm": 291,
       "glb": "wheels/cammus-c5-modified/wheel.glb",
       "preview": "wheels/cammus-c5-modified/preview.png",
-      "updated": null
+      "updated": "2026-11-23"
+    },
+    {
+      "id": "fanatec-clubsport-formula-v2-5-x",
+      "name": "ClubSport Formula V2.5 X",
+      "maker": "Fanatec",
+      "diameterMm": 270,
+      "screen": {
+        "widthMm": 22.3,
+        "heightMm": 11.5
+      },
+      "author": "Virtual Real Cockpit",
+      "authorUrl": "https://virtualrealcockpit.com",
+      "source": "Modelled from the real wheel",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "appMin": "0.3.7",
+      "notes": "Real size, turns about the real steering shaft, facing +Z, with the screen fit in the file. No maker logos, the rev and flag LEDs are off (dark lenses), red accents, and the carbon is a soft colour texture so it reads well in the headset.",
+      "triangles": 55255,
+      "sizeBytes": 2041408,
+      "sha256": "8293ef6672d5107fded8a0a112164ae4ac5d523db3f6189bed6fe3c83e5e6160",
+      "widthMm": 270,
+      "glb": "wheels/fanatec-clubsport-formula-v2-5-x/wheel.glb",
+      "preview": "wheels/fanatec-clubsport-formula-v2-5-x/preview.png",
+      "updated": "2026-11-30"
     },
     {
       "id": "fanatec-csl-elite-mclaren-gt3-v2",
